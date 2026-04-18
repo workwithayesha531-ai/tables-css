@@ -1,0 +1,35 @@
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    background-color: aquamarine;
+    color: aliceblue;
+}
+.tab{
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.tab,thead tr{
+    background-color: pink;
+    color: black;
+    text-align: left;
+    text-transform: uppercase;
+}
+.tab th,.tab td{
+    padding: 15px;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    border-top: 2px solid black;
+    border-right: 2px solid black;
+}
+.tab tbody tr:hover{
+background-color: grey;
+}
+.photo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid black;
+    object-fit: cover;
+}

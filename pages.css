@@ -1,0 +1,50 @@
+
+.ali
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 20px;
+    background-color: azure;
+}
+.ayesh{
+    width: 100%;
+    border-collapse: collapse;
+    background-color:white;
+    box-shadow: 0 1px 3px grey;
+}
+.ayesh,th{
+    text-align: left;
+    padding: 12px 15px;
+    border: 1px solid black;
+    font-weight: bold;
+    color: black;
+}
+.ayesh,td{
+    color: brown;
+    padding: 10px 15px;
+    border: 3px solid grey;
+    font-size: 14px;
+}
+.enter{
+    color: brown;
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.drop{
+    padding: 5px 7px;
+    cursor: pointer;
+    border: 1px solid black ;
+    margin: 5px;
+}
+.drop:focus{
+    outline: none;
+    border-color: black;
+    box-shadow: 1 1 6px grey;
+}
+.lab{
+    text-align: right;
+    color: brown;
+}
+.dv{
+    text-align: right;
+    color: brown;
+}
